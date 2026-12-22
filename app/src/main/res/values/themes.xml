@@ -43,11 +43,17 @@
         <item name="colorBreadcrumbBackground">@color/breadcrumb_background</item>
         <item name="colorIconForeground">@color/icon_foreground</item>
         <item name="drawerBackground">@color/drawer_background</item>
+        <item name="colorCardBackground">@color/card_background</item>
+        <item name="colorListBackground">@color/list_background</item>
         <item name="condensedFontFamily">sans-serif-condensed</item>
     </style>
 
     <style name="ThemeOverlay.UseSystemFont" parent="">
         <item name="condensedFontFamily">@null</item>
+    </style>
+
+    <style name="ThemeOverlay.TransparentWindow" parent="">
+        <item name="android:windowBackground">@android:color/transparent</item>
     </style>
 
     <style name="ThemeOverlay.ColorScheme.Blue" parent="">
@@ -130,6 +136,198 @@
         <item name="colorBreadcrumbBackground">@color/scheme_monochrome_breadcrumb_background</item>
     </style>
 
+    <style name="ThemeOverlay.ColorScheme.PureBlack" parent="">
+        <item name="colorPrimary">@color/scheme_pure_black_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_pure_black_primary_dark</item>
+        <item name="colorAccent">@color/scheme_pure_black_accent</item>
+        <item name="colorSecondary">@color/scheme_pure_black_accent</item>
+        <item name="android:textColorLink">@color/scheme_pure_black_link_text</item>
+        <item name="colorFab">@color/scheme_pure_black_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_pure_black_breadcrumb_background</item>
+        <item name="android:windowBackground">@color/scheme_pure_black_window_bg</item>
+        <item name="android:colorBackground">@color/scheme_pure_black_window_bg</item>
+        <item name="colorSurface">@color/scheme_pure_black_surface</item>
+        <item name="colorCardBackground">@color/scheme_pure_black_surface</item>
+        <item name="colorListBackground">@color/scheme_pure_black_window_bg</item>
+        <item name="drawerBackground">@color/scheme_pure_black_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.GruvboxMaterial" parent="">
+        <item name="colorPrimary">@color/scheme_gruvbox_material_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_gruvbox_material_primary_dark</item>
+        <item name="colorAccent">@color/scheme_gruvbox_material_accent</item>
+        <item name="colorSecondary">@color/scheme_gruvbox_material_accent</item>
+        <item name="android:textColorLink">@color/scheme_gruvbox_material_link_text</item>
+        <item name="colorFab">@color/scheme_gruvbox_material_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_gruvbox_material_breadcrumb_background</item>
+        <item name="android:windowBackground">@color/scheme_gruvbox_material_window_bg</item>
+        <item name="android:colorBackground">@color/scheme_gruvbox_material_window_bg</item>
+        <item name="colorSurface">@color/scheme_gruvbox_material_surface</item>
+        <item name="colorCardBackground">@color/scheme_gruvbox_material_surface</item>
+        <item name="colorListBackground">@color/scheme_gruvbox_material_window_bg</item>
+        <item name="drawerBackground">@color/scheme_gruvbox_material_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.Catppuccin" parent="">
+        <item name="colorPrimary">@color/scheme_catppuccin_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_catppuccin_primary_dark</item>
+        <item name="colorAccent">@color/scheme_catppuccin_accent</item>
+        <item name="colorSecondary">@color/scheme_catppuccin_accent</item>
+        <item name="android:textColorLink">@color/scheme_catppuccin_link_text</item>
+        <item name="colorFab">@color/scheme_catppuccin_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_catppuccin_breadcrumb_background</item>
+        <item name="android:windowBackground">@color/scheme_catppuccin_window_bg</item>
+        <item name="android:colorBackground">@color/scheme_catppuccin_window_bg</item>
+        <item name="colorSurface">@color/scheme_catppuccin_surface</item>
+        <item name="colorCardBackground">@color/scheme_catppuccin_surface</item>
+        <item name="colorListBackground">@color/scheme_catppuccin_window_bg</item>
+        <item name="drawerBackground">@color/scheme_catppuccin_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.Everforest" parent="">
+        <item name="colorPrimary">@color/scheme_everforest_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_everforest_primary_dark</item>
+        <item name="colorAccent">@color/scheme_everforest_accent</item>
+        <item name="colorSecondary">@color/scheme_everforest_accent</item>
+        <item name="android:textColorLink">@color/scheme_everforest_link_text</item>
+        <item name="colorFab">@color/scheme_everforest_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_everforest_breadcrumb_background</item>
+        <item name="android:windowBackground">@color/scheme_everforest_window_bg</item>
+        <item name="android:colorBackground">@color/scheme_everforest_window_bg</item>
+        <item name="colorSurface">@color/scheme_everforest_surface</item>
+        <item name="colorCardBackground">@color/scheme_everforest_surface</item>
+        <item name="colorListBackground">@color/scheme_everforest_window_bg</item>
+        <item name="drawerBackground">@color/scheme_everforest_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.TokyoNight" parent="">
+        <item name="colorPrimary">@color/scheme_tokyo_night_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_tokyo_night_primary_dark</item>
+        <item name="colorAccent">@color/scheme_tokyo_night_accent</item>
+        <item name="colorSecondary">@color/scheme_tokyo_night_accent</item>
+        <item name="android:textColorLink">@color/scheme_tokyo_night_link_text</item>
+        <item name="colorFab">@color/scheme_tokyo_night_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_tokyo_night_breadcrumb_background</item>
+        <item name="android:windowBackground">@color/scheme_tokyo_night_window_bg</item>
+        <item name="android:colorBackground">@color/scheme_tokyo_night_window_bg</item>
+        <item name="colorSurface">@color/scheme_tokyo_night_surface</item>
+        <item name="colorCardBackground">@color/scheme_tokyo_night_surface</item>
+        <item name="colorListBackground">@color/scheme_tokyo_night_window_bg</item>
+        <item name="drawerBackground">@color/scheme_tokyo_night_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.Nord" parent="">
+        <item name="colorPrimary">@color/scheme_nord_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_nord_primary_dark</item>
+        <item name="colorAccent">@color/scheme_nord_accent</item>
+        <item name="colorSecondary">@color/scheme_nord_accent</item>
+        <item name="android:textColorLink">@color/scheme_nord_link_text</item>
+        <item name="colorFab">@color/scheme_nord_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_nord_breadcrumb_background</item>
+        <item name="android:windowBackground">@color/scheme_nord_window_bg</item>
+        <item name="android:colorBackground">@color/scheme_nord_window_bg</item>
+        <item name="colorSurface">@color/scheme_nord_surface</item>
+        <item name="colorCardBackground">@color/scheme_nord_surface</item>
+        <item name="colorListBackground">@color/scheme_nord_window_bg</item>
+        <item name="drawerBackground">@color/scheme_nord_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.Dracula" parent="">
+        <item name="colorPrimary">@color/scheme_dracula_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_dracula_primary_dark</item>
+        <item name="colorAccent">@color/scheme_dracula_accent</item>
+        <item name="colorSecondary">@color/scheme_dracula_accent</item>
+        <item name="android:textColorLink">@color/scheme_dracula_link_text</item>
+        <item name="colorFab">@color/scheme_dracula_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_dracula_breadcrumb_background</item>
+        <item name="android:windowBackground">@color/scheme_dracula_window_bg</item>
+        <item name="android:colorBackground">@color/scheme_dracula_window_bg</item>
+        <item name="colorSurface">@color/scheme_dracula_surface</item>
+        <item name="colorCardBackground">@color/scheme_dracula_surface</item>
+        <item name="colorListBackground">@color/scheme_dracula_window_bg</item>
+        <item name="drawerBackground">@color/scheme_dracula_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.Solarized" parent="">
+        <item name="colorPrimary">@color/scheme_solarized_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_solarized_primary_dark</item>
+        <item name="colorAccent">@color/scheme_solarized_accent</item>
+        <item name="colorSecondary">@color/scheme_solarized_accent</item>
+        <item name="android:textColorLink">@color/scheme_solarized_link_text</item>
+        <item name="colorFab">@color/scheme_solarized_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_solarized_breadcrumb_background</item>
+        <item name="android:windowBackground">@color/scheme_solarized_window_bg</item>
+        <item name="android:colorBackground">@color/scheme_solarized_window_bg</item>
+        <item name="colorSurface">@color/scheme_solarized_surface</item>
+        <item name="colorCardBackground">@color/scheme_solarized_surface</item>
+        <item name="colorListBackground">@color/scheme_solarized_window_bg</item>
+        <item name="drawerBackground">@color/scheme_solarized_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.RosePine" parent="">
+        <item name="colorPrimary">@color/scheme_rose_pine_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_rose_pine_primary_dark</item>
+        <item name="colorAccent">@color/scheme_rose_pine_accent</item>
+        <item name="colorSecondary">@color/scheme_rose_pine_accent</item>
+        <item name="android:textColorLink">@color/scheme_rose_pine_link_text</item>
+        <item name="colorFab">@color/scheme_rose_pine_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_rose_pine_breadcrumb_background</item>
+        <item name="android:windowBackground">@color/scheme_rose_pine_window_bg</item>
+        <item name="android:colorBackground">@color/scheme_rose_pine_window_bg</item>
+        <item name="colorSurface">@color/scheme_rose_pine_surface</item>
+        <item name="colorCardBackground">@color/scheme_rose_pine_surface</item>
+        <item name="colorListBackground">@color/scheme_rose_pine_window_bg</item>
+        <item name="drawerBackground">@color/scheme_rose_pine_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.OneDark" parent="">
+        <item name="colorPrimary">@color/scheme_one_dark_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_one_dark_primary_dark</item>
+        <item name="colorAccent">@color/scheme_one_dark_accent</item>
+        <item name="colorSecondary">@color/scheme_one_dark_accent</item>
+        <item name="android:textColorLink">@color/scheme_one_dark_link_text</item>
+        <item name="colorFab">@color/scheme_one_dark_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_one_dark_breadcrumb_background</item>
+        <item name="android:windowBackground">@color/scheme_one_dark_window_bg</item>
+        <item name="android:colorBackground">@color/scheme_one_dark_window_bg</item>
+        <item name="colorSurface">@color/scheme_one_dark_surface</item>
+        <item name="colorCardBackground">@color/scheme_one_dark_surface</item>
+        <item name="colorListBackground">@color/scheme_one_dark_window_bg</item>
+        <item name="drawerBackground">@color/scheme_one_dark_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.Kanagawa" parent="">
+        <item name="colorPrimary">@color/scheme_kanagawa_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_kanagawa_primary_dark</item>
+        <item name="colorAccent">@color/scheme_kanagawa_accent</item>
+        <item name="colorSecondary">@color/scheme_kanagawa_accent</item>
+        <item name="android:textColorLink">@color/scheme_kanagawa_link_text</item>
+        <item name="colorFab">@color/scheme_kanagawa_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_kanagawa_breadcrumb_background</item>
+        <item name="android:windowBackground">@color/scheme_kanagawa_window_bg</item>
+        <item name="android:colorBackground">@color/scheme_kanagawa_window_bg</item>
+        <item name="colorSurface">@color/scheme_kanagawa_surface</item>
+        <item name="colorCardBackground">@color/scheme_kanagawa_surface</item>
+        <item name="colorListBackground">@color/scheme_kanagawa_window_bg</item>
+        <item name="drawerBackground">@color/scheme_kanagawa_surface</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.Monokai" parent="">
+        <item name="colorPrimary">@color/scheme_monokai_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_monokai_primary_dark</item>
+        <item name="colorAccent">@color/scheme_monokai_accent</item>
+        <item name="colorSecondary">@color/scheme_monokai_accent</item>
+        <item name="android:textColorLink">@color/scheme_monokai_link_text</item>
+        <item name="colorFab">@color/scheme_monokai_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_monokai_breadcrumb_background</item>
+        <item name="android:windowBackground">@color/scheme_monokai_window_bg</item>
+        <item name="android:colorBackground">@color/scheme_monokai_window_bg</item>
+        <item name="colorSurface">@color/scheme_monokai_surface</item>
+        <item name="colorCardBackground">@color/scheme_monokai_surface</item>
+        <item name="colorListBackground">@color/scheme_monokai_window_bg</item>
+        <item name="drawerBackground">@color/scheme_monokai_surface</item>
+    </style>
+
     <style name="TransparentTheme" parent="AppTheme">
         <item name="android:windowBackground">@android:color/transparent</item>
         <item name="android:colorBackgroundCacheHint">@null</item>
@@ -164,6 +362,7 @@
         <item name="android:layout_marginTop">@dimen/card_top_bottom_margin</item>
         <item name="android:layout_marginBottom">@dimen/card_top_bottom_margin</item>
         <item name="android:foreground">?android:attr/selectableItemBackground</item>
+        <item name="cardBackgroundColor">?attr/colorCardBackground</item>
     </style>
 
 </resources>

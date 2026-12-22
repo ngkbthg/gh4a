@@ -652,6 +652,18 @@
     <string name="color_scheme_orange">Orange</string>
     <string name="color_scheme_pink">Pink</string>
     <string name="color_scheme_monochrome">Monochrome</string>
+    <string name="color_scheme_pure_black">Pure Black (AMOLED)</string>
+    <string name="color_scheme_gruvbox_material">Gruvbox Material</string>
+    <string name="color_scheme_catppuccin">Catppuccin</string>
+    <string name="color_scheme_everforest">Everforest</string>
+    <string name="color_scheme_tokyo_night">Tokyo Night</string>
+    <string name="color_scheme_nord">Nord</string>
+    <string name="color_scheme_dracula">Dracula</string>
+    <string name="color_scheme_solarized">Solarized</string>
+    <string name="color_scheme_rose_pine">Rosé Pine</string>
+    <string name="color_scheme_one_dark">One Dark</string>
+    <string name="color_scheme_kanagawa">Kanagawa</string>
+    <string name="color_scheme_monokai">Monokai</string>
 
     <string name="use_system_font">Use system font</string>
     <string name="use_system_font_summary">Use the device default font instead of custom condensed fonts</string>

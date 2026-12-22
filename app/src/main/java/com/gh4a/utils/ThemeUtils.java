@@ -10,7 +10,10 @@ import androidx.annotation.StyleRes;
 import androidx.core.content.ContextCompat;
 
 import com.gh4a.R;
+import com.gh4a.activities.CreateReviewActivity;
+import com.gh4a.activities.EditCommentActivity;
 import com.gh4a.fragment.SettingsFragment;
+import com.gh4a.resolver.BrowseFilter;
 
 import java.util.Locale;
 
@@ -24,6 +27,18 @@ public class ThemeUtils {
     public static final String SCHEME_ORANGE = "orange";
     public static final String SCHEME_PINK = "pink";
     public static final String SCHEME_MONOCHROME = "monochrome";
+    public static final String SCHEME_PURE_BLACK = "pure_black";
+    public static final String SCHEME_GRUVBOX_MATERIAL = "gruvbox_material";
+    public static final String SCHEME_CATPPUCCIN = "catppuccin";
+    public static final String SCHEME_EVERFOREST = "everforest";
+    public static final String SCHEME_TOKYO_NIGHT = "tokyo_night";
+    public static final String SCHEME_NORD = "nord";
+    public static final String SCHEME_DRACULA = "dracula";
+    public static final String SCHEME_SOLARIZED = "solarized";
+    public static final String SCHEME_ROSE_PINE = "rose_pine";
+    public static final String SCHEME_ONE_DARK = "one_dark";
+    public static final String SCHEME_KANAGAWA = "kanagawa";
+    public static final String SCHEME_MONOKAI = "monokai";
 
     public static boolean useSystemFont(Context context) {
         if (context == null) {
@@ -58,6 +73,18 @@ public class ThemeUtils {
             case SCHEME_ORANGE -> R.style.ThemeOverlay_ColorScheme_Orange;
             case SCHEME_PINK -> R.style.ThemeOverlay_ColorScheme_Pink;
             case SCHEME_MONOCHROME -> R.style.ThemeOverlay_ColorScheme_Monochrome;
+            case SCHEME_PURE_BLACK -> R.style.ThemeOverlay_ColorScheme_PureBlack;
+            case SCHEME_GRUVBOX_MATERIAL -> R.style.ThemeOverlay_ColorScheme_GruvboxMaterial;
+            case SCHEME_CATPPUCCIN -> R.style.ThemeOverlay_ColorScheme_Catppuccin;
+            case SCHEME_EVERFOREST -> R.style.ThemeOverlay_ColorScheme_Everforest;
+            case SCHEME_TOKYO_NIGHT -> R.style.ThemeOverlay_ColorScheme_TokyoNight;
+            case SCHEME_NORD -> R.style.ThemeOverlay_ColorScheme_Nord;
+            case SCHEME_DRACULA -> R.style.ThemeOverlay_ColorScheme_Dracula;
+            case SCHEME_SOLARIZED -> R.style.ThemeOverlay_ColorScheme_Solarized;
+            case SCHEME_ROSE_PINE -> R.style.ThemeOverlay_ColorScheme_RosePine;
+            case SCHEME_ONE_DARK -> R.style.ThemeOverlay_ColorScheme_OneDark;
+            case SCHEME_KANAGAWA -> R.style.ThemeOverlay_ColorScheme_Kanagawa;
+            case SCHEME_MONOKAI -> R.style.ThemeOverlay_ColorScheme_Monokai;
             default -> 0;
         };
     }
@@ -76,6 +103,18 @@ public class ThemeUtils {
             case SCHEME_ORANGE -> R.color.scheme_orange_primary;
             case SCHEME_PINK -> R.color.scheme_pink_primary;
             case SCHEME_MONOCHROME -> R.color.scheme_monochrome_primary;
+            case SCHEME_PURE_BLACK -> R.color.scheme_pure_black_accent;
+            case SCHEME_GRUVBOX_MATERIAL -> R.color.scheme_gruvbox_material_accent;
+            case SCHEME_CATPPUCCIN -> R.color.scheme_catppuccin_accent;
+            case SCHEME_EVERFOREST -> R.color.scheme_everforest_accent;
+            case SCHEME_TOKYO_NIGHT -> R.color.scheme_tokyo_night_accent;
+            case SCHEME_NORD -> R.color.scheme_nord_accent;
+            case SCHEME_DRACULA -> R.color.scheme_dracula_accent;
+            case SCHEME_SOLARIZED -> R.color.scheme_solarized_accent;
+            case SCHEME_ROSE_PINE -> R.color.scheme_rose_pine_accent;
+            case SCHEME_ONE_DARK -> R.color.scheme_one_dark_accent;
+            case SCHEME_KANAGAWA -> R.color.scheme_kanagawa_accent;
+            case SCHEME_MONOKAI -> R.color.scheme_monokai_accent;
             default -> R.color.octodroid;
         };
     }
@@ -93,6 +132,11 @@ public class ThemeUtils {
         int colorSchemeOverlay = getColorSchemeOverlayResId(getColorScheme(activity));
         if (colorSchemeOverlay != 0) {
             activity.getTheme().applyStyle(colorSchemeOverlay, true);
+            if (activity instanceof EditCommentActivity
+                    || activity instanceof CreateReviewActivity
+                    || activity instanceof BrowseFilter) {
+                activity.getTheme().applyStyle(R.style.ThemeOverlay_TransparentWindow, true);
+            }
         }
         if (useSystemFont(activity)) {
             activity.getTheme().applyStyle(R.style.ThemeOverlay_UseSystemFont, true);

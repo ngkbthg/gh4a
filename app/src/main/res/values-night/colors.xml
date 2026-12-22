@@ -36,6 +36,7 @@
 
     <color name="drawer_background">@color/background_floating_material_dark</color>
     <color name="list_background">@android:color/transparent</color>
+    <color name="card_background">@color/cardview_dark_background</color>
     <color name="icon_foreground">#ccffffff</color>
     <color name="breadcrumb_background">#587849</color>
 
@@ -95,4 +96,113 @@
     <color name="scheme_monochrome_link_text">#B0BEC5</color>
     <color name="scheme_monochrome_fab">#546E7A</color>
     <color name="scheme_monochrome_breadcrumb_background">#37474F</color>
+
+    <!-- Popular developer & AMOLED color schemes (Night) -->
+    <color name="scheme_pure_black_primary">#000000</color>
+    <color name="scheme_pure_black_primary_dark">#000000</color>
+    <color name="scheme_pure_black_accent">#E0E0E0</color>
+    <color name="scheme_pure_black_link_text">#90CAF9</color>
+    <color name="scheme_pure_black_fab">#333333</color>
+    <color name="scheme_pure_black_breadcrumb_background">#141414</color>
+    <color name="scheme_pure_black_window_bg">#000000</color>
+    <color name="scheme_pure_black_surface">#0D0D0D</color>
+
+    <color name="scheme_gruvbox_material_primary">#3C3836</color>
+    <color name="scheme_gruvbox_material_primary_dark">#282828</color>
+    <color name="scheme_gruvbox_material_accent">#D8A657</color>
+    <color name="scheme_gruvbox_material_link_text">#89B482</color>
+    <color name="scheme_gruvbox_material_fab">#A9B665</color>
+    <color name="scheme_gruvbox_material_breadcrumb_background">#504945</color>
+    <color name="scheme_gruvbox_material_window_bg">#282828</color>
+    <color name="scheme_gruvbox_material_surface">#32302F</color>
+
+    <color name="scheme_catppuccin_primary">#313244</color>
+    <color name="scheme_catppuccin_primary_dark">#181825</color>
+    <color name="scheme_catppuccin_accent">#CBA6F7</color>
+    <color name="scheme_catppuccin_link_text">#89B4FA</color>
+    <color name="scheme_catppuccin_fab">#CBA6F7</color>
+    <color name="scheme_catppuccin_breadcrumb_background">#45475A</color>
+    <color name="scheme_catppuccin_window_bg">#1E1E2E</color>
+    <color name="scheme_catppuccin_surface">#262637</color>
+
+    <color name="scheme_everforest_primary">#3D484D</color>
+    <color name="scheme_everforest_primary_dark">#2D353B</color>
+    <color name="scheme_everforest_accent">#A7C080</color>
+    <color name="scheme_everforest_link_text">#83C092</color>
+    <color name="scheme_everforest_fab">#A7C080</color>
+    <color name="scheme_everforest_breadcrumb_background">#475258</color>
+    <color name="scheme_everforest_window_bg">#2D353B</color>
+    <color name="scheme_everforest_surface">#343F44</color>
+
+    <color name="scheme_tokyo_night_primary">#24283B</color>
+    <color name="scheme_tokyo_night_primary_dark">#16161E</color>
+    <color name="scheme_tokyo_night_accent">#7AA2F7</color>
+    <color name="scheme_tokyo_night_link_text">#7DCFFF</color>
+    <color name="scheme_tokyo_night_fab">#7AA2F7</color>
+    <color name="scheme_tokyo_night_breadcrumb_background">#2F3549</color>
+    <color name="scheme_tokyo_night_window_bg">#1A1B26</color>
+    <color name="scheme_tokyo_night_surface">#24283B</color>
+
+    <color name="scheme_nord_primary">#3B4252</color>
+    <color name="scheme_nord_primary_dark">#2E3440</color>
+    <color name="scheme_nord_accent">#88C0D0</color>
+    <color name="scheme_nord_link_text">#88C0D0</color>
+    <color name="scheme_nord_fab">#81A1C1</color>
+    <color name="scheme_nord_breadcrumb_background">#434C5E</color>
+    <color name="scheme_nord_window_bg">#2E3440</color>
+    <color name="scheme_nord_surface">#3B4252</color>
+
+    <color name="scheme_dracula_primary">#44475A</color>
+    <color name="scheme_dracula_primary_dark">#21222C</color>
+    <color name="scheme_dracula_accent">#BD93F9</color>
+    <color name="scheme_dracula_link_text">#8BE9FD</color>
+    <color name="scheme_dracula_fab">#BD93F9</color>
+    <color name="scheme_dracula_breadcrumb_background">#4E5268</color>
+    <color name="scheme_dracula_window_bg">#282A36</color>
+    <color name="scheme_dracula_surface">#343746</color>
+
+    <color name="scheme_solarized_primary">#073642</color>
+    <color name="scheme_solarized_primary_dark">#002B36</color>
+    <color name="scheme_solarized_accent">#2AA198</color>
+    <color name="scheme_solarized_link_text">#268BD2</color>
+    <color name="scheme_solarized_fab">#2AA198</color>
+    <color name="scheme_solarized_breadcrumb_background">#0D4655</color>
+    <color name="scheme_solarized_window_bg">#002B36</color>
+    <color name="scheme_solarized_surface">#073642</color>
+
+    <color name="scheme_rose_pine_primary">#26233A</color>
+    <color name="scheme_rose_pine_primary_dark">#191724</color>
+    <color name="scheme_rose_pine_accent">#EBBCBA</color>
+    <color name="scheme_rose_pine_link_text">#C4A7E7</color>
+    <color name="scheme_rose_pine_fab">#EB6F92</color>
+    <color name="scheme_rose_pine_breadcrumb_background">#393552</color>
+    <color name="scheme_rose_pine_window_bg">#191724</color>
+    <color name="scheme_rose_pine_surface">#1F1D2E</color>
+
+    <color name="scheme_one_dark_primary">#2C313C</color>
+    <color name="scheme_one_dark_primary_dark">#21252B</color>
+    <color name="scheme_one_dark_accent">#61AFEF</color>
+    <color name="scheme_one_dark_link_text">#61AFEF</color>
+    <color name="scheme_one_dark_fab">#528BFF</color>
+    <color name="scheme_one_dark_breadcrumb_background">#383E4A</color>
+    <color name="scheme_one_dark_window_bg">#282C34</color>
+    <color name="scheme_one_dark_surface">#21252B</color>
+
+    <color name="scheme_kanagawa_primary">#2A2A37</color>
+    <color name="scheme_kanagawa_primary_dark">#16161D</color>
+    <color name="scheme_kanagawa_accent">#7E9CD8</color>
+    <color name="scheme_kanagawa_link_text">#7FB4CA</color>
+    <color name="scheme_kanagawa_fab">#957FB8</color>
+    <color name="scheme_kanagawa_breadcrumb_background">#363646</color>
+    <color name="scheme_kanagawa_window_bg">#1F1F28</color>
+    <color name="scheme_kanagawa_surface">#2A2A37</color>
+
+    <color name="scheme_monokai_primary">#3E3D32</color>
+    <color name="scheme_monokai_primary_dark">#272822</color>
+    <color name="scheme_monokai_accent">#A6E22E</color>
+    <color name="scheme_monokai_link_text">#66D9EF</color>
+    <color name="scheme_monokai_fab">#F92672</color>
+    <color name="scheme_monokai_breadcrumb_background">#49483E</color>
+    <color name="scheme_monokai_window_bg">#272822</color>
+    <color name="scheme_monokai_surface">#31322A</color>
 </resources>

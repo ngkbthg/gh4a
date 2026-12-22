@@ -8,7 +8,7 @@ About this Fork
 ---------------
 This fork of OctoDroid changes nothing else and only adds:
 1. A **Use system font** toggle in Settings (replaces custom condensed fonts and WebView Roboto override with the device default font)
-2. **Color scheme** customizations in Settings (Default Green, Blue, Indigo, Teal, Purple, Red, Orange, Pink, Monochrome)
+2. **Color scheme** customizations in Settings — 21 Day & Night palettes: Default (Green), Blue, Indigo, Teal, Purple, Red, Orange, Pink, Monochrome, Pure Black (AMOLED), Gruvbox Material, Catppuccin, Everforest, Tokyo Night, Nord, Dracula, Solarized, Rosé Pine, One Dark, Kanagawa, and Monokai
 
 All other existing OctoDroid functionality is kept intact.
 

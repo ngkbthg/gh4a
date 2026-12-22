@@ -24,6 +24,8 @@
     <attr name="colorDiffRemoveLineNumberBackground" format="color" />
     <attr name="colorCodeBackground" format="color" />
     <attr name="colorIconForeground" format="color" />
+    <attr name="colorCardBackground" format="color" />
+    <attr name="colorListBackground" format="color" />
     <attr name="condensedFontFamily" format="string" />
 
     <attr name="maxHeight" format="dimension" />

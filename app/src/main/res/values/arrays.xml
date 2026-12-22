@@ -18,6 +18,18 @@
         <item>@string/color_scheme_orange</item>
         <item>@string/color_scheme_pink</item>
         <item>@string/color_scheme_monochrome</item>
+        <item>@string/color_scheme_pure_black</item>
+        <item>@string/color_scheme_gruvbox_material</item>
+        <item>@string/color_scheme_catppuccin</item>
+        <item>@string/color_scheme_everforest</item>
+        <item>@string/color_scheme_tokyo_night</item>
+        <item>@string/color_scheme_nord</item>
+        <item>@string/color_scheme_dracula</item>
+        <item>@string/color_scheme_solarized</item>
+        <item>@string/color_scheme_rose_pine</item>
+        <item>@string/color_scheme_one_dark</item>
+        <item>@string/color_scheme_kanagawa</item>
+        <item>@string/color_scheme_monokai</item>
     </string-array>
     <string-array name="color_scheme_values" translatable="false">
         <item>green</item>
@@ -29,6 +41,18 @@
         <item>orange</item>
         <item>pink</item>
         <item>monochrome</item>
+        <item>pure_black</item>
+        <item>gruvbox_material</item>
+        <item>catppuccin</item>
+        <item>everforest</item>
+        <item>tokyo_night</item>
+        <item>nord</item>
+        <item>dracula</item>
+        <item>solarized</item>
+        <item>rose_pine</item>
+        <item>one_dark</item>
+        <item>kanagawa</item>
+        <item>monokai</item>
     </string-array>
     <string-array name="start_page_items" translatable="false">
         <item>@string/start_page_last_selected</item>

@@ -45,7 +45,19 @@ public class ThemeUtilsTest {
                 ThemeUtils.SCHEME_RED,
                 ThemeUtils.SCHEME_ORANGE,
                 ThemeUtils.SCHEME_PINK,
-                ThemeUtils.SCHEME_MONOCHROME
+                ThemeUtils.SCHEME_MONOCHROME,
+                ThemeUtils.SCHEME_PURE_BLACK,
+                ThemeUtils.SCHEME_GRUVBOX_MATERIAL,
+                ThemeUtils.SCHEME_CATPPUCCIN,
+                ThemeUtils.SCHEME_EVERFOREST,
+                ThemeUtils.SCHEME_TOKYO_NIGHT,
+                ThemeUtils.SCHEME_NORD,
+                ThemeUtils.SCHEME_DRACULA,
+                ThemeUtils.SCHEME_SOLARIZED,
+                ThemeUtils.SCHEME_ROSE_PINE,
+                ThemeUtils.SCHEME_ONE_DARK,
+                ThemeUtils.SCHEME_KANAGAWA,
+                ThemeUtils.SCHEME_MONOKAI
         };
         for (String scheme : schemes) {
             assertNotEquals("Expected non-zero overlay for " + scheme,
@@ -99,5 +111,29 @@ public class ThemeUtilsTest {
                 ThemeUtils.getNotificationColorResId(ThemeUtils.SCHEME_PINK));
         assertEquals(R.color.scheme_monochrome_primary,
                 ThemeUtils.getNotificationColorResId(ThemeUtils.SCHEME_MONOCHROME));
+        assertEquals(R.color.scheme_pure_black_accent,
+                ThemeUtils.getNotificationColorResId(ThemeUtils.SCHEME_PURE_BLACK));
+        assertEquals(R.color.scheme_gruvbox_material_accent,
+                ThemeUtils.getNotificationColorResId(ThemeUtils.SCHEME_GRUVBOX_MATERIAL));
+        assertEquals(R.color.scheme_catppuccin_accent,
+                ThemeUtils.getNotificationColorResId(ThemeUtils.SCHEME_CATPPUCCIN));
+        assertEquals(R.color.scheme_everforest_accent,
+                ThemeUtils.getNotificationColorResId(ThemeUtils.SCHEME_EVERFOREST));
+        assertEquals(R.color.scheme_tokyo_night_accent,
+                ThemeUtils.getNotificationColorResId(ThemeUtils.SCHEME_TOKYO_NIGHT));
+        assertEquals(R.color.scheme_nord_accent,
+                ThemeUtils.getNotificationColorResId(ThemeUtils.SCHEME_NORD));
+        assertEquals(R.color.scheme_dracula_accent,
+                ThemeUtils.getNotificationColorResId(ThemeUtils.SCHEME_DRACULA));
+        assertEquals(R.color.scheme_solarized_accent,
+                ThemeUtils.getNotificationColorResId(ThemeUtils.SCHEME_SOLARIZED));
+        assertEquals(R.color.scheme_rose_pine_accent,
+                ThemeUtils.getNotificationColorResId(ThemeUtils.SCHEME_ROSE_PINE));
+        assertEquals(R.color.scheme_one_dark_accent,
+                ThemeUtils.getNotificationColorResId(ThemeUtils.SCHEME_ONE_DARK));
+        assertEquals(R.color.scheme_kanagawa_accent,
+                ThemeUtils.getNotificationColorResId(ThemeUtils.SCHEME_KANAGAWA));
+        assertEquals(R.color.scheme_monokai_accent,
+                ThemeUtils.getNotificationColorResId(ThemeUtils.SCHEME_MONOKAI));
     }
 }

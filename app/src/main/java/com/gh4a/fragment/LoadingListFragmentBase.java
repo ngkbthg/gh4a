@@ -57,7 +57,8 @@ public abstract class LoadingListFragmentBase extends LoadingFragmentBase implem
             mRecyclerView.addItemDecoration(new DividerItemDecoration(view.getContext()));
         }
         if (!hasCards()) {
-            mRecyclerView.setBackgroundResource(R.color.list_background);
+            mRecyclerView.setBackgroundColor(com.gh4a.utils.UiUtils.resolveColor(
+                    view.getContext(), R.attr.colorListBackground));
         }
 
         mFastScroller = view.findViewById(R.id.fast_scroller);

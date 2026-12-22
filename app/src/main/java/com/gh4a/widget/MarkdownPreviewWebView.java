@@ -211,9 +211,16 @@ public class MarkdownPreviewWebView extends WebView implements NestedScrollingCh
         HtmlUtils.writeCssInclude(content, "markdown", cssTheme);
         HtmlUtils.writeCssInclude(content, "mdpreview", cssTheme);
         int linkColor = UiUtils.resolveColor(getContext(), android.R.attr.textColorLink);
+        int bgColor = UiUtils.resolveColor(getContext(), android.R.attr.colorBackground);
         content.append("<style>a { color: ")
                 .append(ThemeUtils.toCssHexColor(linkColor))
-                .append("; }</style>");
+                .append("; }");
+        if ((bgColor >>> 24) != 0) {
+            content.append(" body { background-color: ")
+                    .append(ThemeUtils.toCssHexColor(bgColor))
+                    .append("; }");
+        }
+        content.append("</style>");
         content.append("</head>");
 
         content.append("<body>");
