@@ -8,6 +8,28 @@
         <item>1</item>
         <item>0</item>
     </string-array>
+    <string-array name="color_scheme_items">
+        <item>@string/color_scheme_green</item>
+        <item>@string/color_scheme_blue</item>
+        <item>@string/color_scheme_indigo</item>
+        <item>@string/color_scheme_teal</item>
+        <item>@string/color_scheme_purple</item>
+        <item>@string/color_scheme_red</item>
+        <item>@string/color_scheme_orange</item>
+        <item>@string/color_scheme_pink</item>
+        <item>@string/color_scheme_monochrome</item>
+    </string-array>
+    <string-array name="color_scheme_values" translatable="false">
+        <item>green</item>
+        <item>blue</item>
+        <item>indigo</item>
+        <item>teal</item>
+        <item>purple</item>
+        <item>red</item>
+        <item>orange</item>
+        <item>pink</item>
+        <item>monochrome</item>
+    </string-array>
     <string-array name="start_page_items" translatable="false">
         <item>@string/start_page_last_selected</item>
         <item>@string/user_news_feed</item>

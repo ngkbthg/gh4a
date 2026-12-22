@@ -26,6 +26,8 @@ import com.gh4a.activities.WebViewerActivity;
 import com.gh4a.utils.HtmlUtils;
 import com.gh4a.utils.IntentUtils;
 import com.gh4a.utils.StringUtils;
+import com.gh4a.utils.ThemeUtils;
+import com.gh4a.utils.UiUtils;
 
 public class MarkdownPreviewWebView extends WebView implements NestedScrollingChild2 {
     private final NestedScrollingChildHelper mChildHelper;
@@ -208,6 +210,10 @@ public class MarkdownPreviewWebView extends WebView implements NestedScrollingCh
         HtmlUtils.writeScriptInclude(content, "showdown");
         HtmlUtils.writeCssInclude(content, "markdown", cssTheme);
         HtmlUtils.writeCssInclude(content, "mdpreview", cssTheme);
+        int linkColor = UiUtils.resolveColor(getContext(), android.R.attr.textColorLink);
+        content.append("<style>a { color: ")
+                .append(ThemeUtils.toCssHexColor(linkColor))
+                .append("; }</style>");
         content.append("</head>");
 
         content.append("<body>");

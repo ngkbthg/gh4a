@@ -26,7 +26,7 @@
         android:paddingRight="8dp"
         android:paddingTop="5dp"
         android:textAppearance="?android:attr/textAppearanceMedium"
-        android:fontFamily="sans-serif-condensed"
+        android:fontFamily="?attr/condensedFontFamily"
         tools:text="Label title" />
 
 </LinearLayout>

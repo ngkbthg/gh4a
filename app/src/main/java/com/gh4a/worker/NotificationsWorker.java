@@ -390,7 +390,7 @@ public class NotificationsWorker extends Worker {
     private NotificationCompat.Builder makeBaseBuilder() {
         return new NotificationCompat.Builder(getApplicationContext(), CHANNEL_GITHUB_NOTIFICATIONS)
                 .setSmallIcon(R.drawable.notification)
-                .setColor(ContextCompat.getColor(getApplicationContext(), R.color.octodroid));
+                .setColor(com.gh4a.utils.ThemeUtils.getNotificationColor(getApplicationContext()));
     }
 
     private Bitmap loadRoundUserAvatar(User user) {

@@ -43,6 +43,91 @@
         <item name="colorBreadcrumbBackground">@color/breadcrumb_background</item>
         <item name="colorIconForeground">@color/icon_foreground</item>
         <item name="drawerBackground">@color/drawer_background</item>
+        <item name="condensedFontFamily">sans-serif-condensed</item>
+    </style>
+
+    <style name="ThemeOverlay.UseSystemFont" parent="">
+        <item name="condensedFontFamily">@null</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.Blue" parent="">
+        <item name="colorPrimary">@color/scheme_blue_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_blue_primary_dark</item>
+        <item name="colorAccent">@color/scheme_blue_accent</item>
+        <item name="colorSecondary">@color/scheme_blue_primary</item>
+        <item name="android:textColorLink">@color/scheme_blue_link_text</item>
+        <item name="colorFab">@color/scheme_blue_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_blue_breadcrumb_background</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.Indigo" parent="">
+        <item name="colorPrimary">@color/scheme_indigo_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_indigo_primary_dark</item>
+        <item name="colorAccent">@color/scheme_indigo_accent</item>
+        <item name="colorSecondary">@color/scheme_indigo_primary</item>
+        <item name="android:textColorLink">@color/scheme_indigo_link_text</item>
+        <item name="colorFab">@color/scheme_indigo_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_indigo_breadcrumb_background</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.Teal" parent="">
+        <item name="colorPrimary">@color/scheme_teal_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_teal_primary_dark</item>
+        <item name="colorAccent">@color/scheme_teal_accent</item>
+        <item name="colorSecondary">@color/scheme_teal_primary</item>
+        <item name="android:textColorLink">@color/scheme_teal_link_text</item>
+        <item name="colorFab">@color/scheme_teal_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_teal_breadcrumb_background</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.Purple" parent="">
+        <item name="colorPrimary">@color/scheme_purple_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_purple_primary_dark</item>
+        <item name="colorAccent">@color/scheme_purple_accent</item>
+        <item name="colorSecondary">@color/scheme_purple_primary</item>
+        <item name="android:textColorLink">@color/scheme_purple_link_text</item>
+        <item name="colorFab">@color/scheme_purple_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_purple_breadcrumb_background</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.Red" parent="">
+        <item name="colorPrimary">@color/scheme_red_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_red_primary_dark</item>
+        <item name="colorAccent">@color/scheme_red_accent</item>
+        <item name="colorSecondary">@color/scheme_red_primary</item>
+        <item name="android:textColorLink">@color/scheme_red_link_text</item>
+        <item name="colorFab">@color/scheme_red_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_red_breadcrumb_background</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.Orange" parent="">
+        <item name="colorPrimary">@color/scheme_orange_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_orange_primary_dark</item>
+        <item name="colorAccent">@color/scheme_orange_accent</item>
+        <item name="colorSecondary">@color/scheme_orange_primary</item>
+        <item name="android:textColorLink">@color/scheme_orange_link_text</item>
+        <item name="colorFab">@color/scheme_orange_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_orange_breadcrumb_background</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.Pink" parent="">
+        <item name="colorPrimary">@color/scheme_pink_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_pink_primary_dark</item>
+        <item name="colorAccent">@color/scheme_pink_accent</item>
+        <item name="colorSecondary">@color/scheme_pink_primary</item>
+        <item name="android:textColorLink">@color/scheme_pink_link_text</item>
+        <item name="colorFab">@color/scheme_pink_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_pink_breadcrumb_background</item>
+    </style>
+
+    <style name="ThemeOverlay.ColorScheme.Monochrome" parent="">
+        <item name="colorPrimary">@color/scheme_monochrome_primary</item>
+        <item name="colorPrimaryDark">@color/scheme_monochrome_primary_dark</item>
+        <item name="colorAccent">@color/scheme_monochrome_accent</item>
+        <item name="colorSecondary">@color/scheme_monochrome_primary</item>
+        <item name="android:textColorLink">@color/scheme_monochrome_link_text</item>
+        <item name="colorFab">@color/scheme_monochrome_fab</item>
+        <item name="colorBreadcrumbBackground">@color/scheme_monochrome_breadcrumb_background</item>
     </style>
 
     <style name="TransparentTheme" parent="AppTheme">

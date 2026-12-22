@@ -12,13 +12,30 @@ if (clientPropFile.canRead()) {
     clientProps.load(new FileInputStream(clientPropFile))
 }
 
+def quoteJavaString = { String value ->
+    if (value == null) {
+        return '""'
+    }
+    def trimmed = value.trim()
+    if (trimmed.length() >= 2 && trimmed.startsWith('"') && trimmed.endsWith('"')) {
+        return trimmed
+    }
+    def escaped = trimmed.replace('\\', '\\\\').replace('"', '\\"')
+    return '"' + escaped + '"'
+}
+
 ext {
     if (clientProps.containsKey('ClientId')
             && clientProps.containsKey('ClientSecret')) {
         ClientId = clientProps['ClientId']
         ClientSecret = clientProps['ClientSecret']
+    } else if (System.getenv('GH_CLIENT_ID') && System.getenv('GH_CLIENT_SECRET')) {
+        ClientId = quoteJavaString(System.getenv('GH_CLIENT_ID'))
+        ClientSecret = quoteJavaString(System.getenv('GH_CLIENT_SECRET'))
     } else {
-        println 'client.properties not found or incomplete'
+        println 'client.properties not found or incomplete and GH_CLIENT_ID/GH_CLIENT_SECRET not set; using empty OAuth credentials'
+        ClientId = '""'
+        ClientSecret = '""'
     }
 }
 
@@ -122,7 +139,15 @@ if (props.containsKey('STORE_FILE')
     android.signingConfigs.release.storePassword = props['STORE_PASSWORD']
     android.signingConfigs.release.keyAlias = props['KEY_ALIAS']
     android.signingConfigs.release.keyPassword = props['KEY_PASSWORD']
+} else if (System.getenv('SIGNING_STORE_FILE')
+        && System.getenv('SIGNING_STORE_PASSWORD')
+        && System.getenv('SIGNING_KEY_ALIAS')
+        && System.getenv('SIGNING_KEY_PASSWORD')) {
+    android.signingConfigs.release.storeFile = file(System.getenv('SIGNING_STORE_FILE'))
+    android.signingConfigs.release.storePassword = System.getenv('SIGNING_STORE_PASSWORD')
+    android.signingConfigs.release.keyAlias = System.getenv('SIGNING_KEY_ALIAS')
+    android.signingConfigs.release.keyPassword = System.getenv('SIGNING_KEY_PASSWORD')
 } else {
-    println 'signing.properties not found or incomplete'
+    println 'signing.properties not found or incomplete and SIGNING_* env vars not set'
     android.buildTypes.release.signingConfig = null
 }

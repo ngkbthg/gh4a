@@ -22,6 +22,7 @@ public class BrowseFilter extends AppCompatActivity {
 
     public void onCreate(Bundle savedInstanceState) {
         setTheme(R.style.TransparentTheme);
+        com.gh4a.utils.ThemeUtils.applyThemeOverlays(this);
 
         super.onCreate(savedInstanceState);
 

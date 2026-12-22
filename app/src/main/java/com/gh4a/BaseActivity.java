@@ -159,6 +159,7 @@ public abstract class BaseActivity extends AppCompatActivity implements
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        com.gh4a.utils.ThemeUtils.applyThemeOverlays(this);
         Bundle extras = getIntent().getExtras();
         if (extras != null) {
             onInitExtras(extras);

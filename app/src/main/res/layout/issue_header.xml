@@ -39,7 +39,7 @@
             android:textAppearance="@style/TextAppearance.AppCompat.Title"
             android:textColor="?android:attr/textColorPrimary"
             android:textIsSelectable="true"
-            android:fontFamily="sans-serif-condensed"
+            android:fontFamily="?attr/condensedFontFamily"
             tools:text="Issue title that is long enough to make the content scrollable nice" />
 
     </HorizontalScrollView>

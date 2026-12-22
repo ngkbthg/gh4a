@@ -641,4 +641,18 @@
     <string name="use_custom_tabs">Use built-in browser</string>
     <string name="open_links_inside_app">Open links inside the app</string>
     <string name="open_links_external_browser">Open links in an external browser</string>
+
+    <string name="color_scheme">Color scheme</string>
+    <string name="color_scheme_green">Default (Green)</string>
+    <string name="color_scheme_blue">Blue</string>
+    <string name="color_scheme_indigo">Indigo</string>
+    <string name="color_scheme_teal">Teal</string>
+    <string name="color_scheme_purple">Purple</string>
+    <string name="color_scheme_red">Red</string>
+    <string name="color_scheme_orange">Orange</string>
+    <string name="color_scheme_pink">Pink</string>
+    <string name="color_scheme_monochrome">Monochrome</string>
+
+    <string name="use_system_font">Use system font</string>
+    <string name="use_system_font_summary">Use the device default font instead of custom condensed fonts</string>
 </resources>

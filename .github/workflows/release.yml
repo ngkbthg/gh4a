@@ -1,0 +1,131 @@
+name: Build and Release APK
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag name (defaults to v<versionName> from app/build.gradle)'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Prepare OAuth credentials and release keystore
+        id: secrets
+        env:
+          GH_CLIENT_ID: ${{ secrets.GH_CLIENT_ID }}
+          GH_CLIENT_SECRET: ${{ secrets.GH_CLIENT_SECRET }}
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+
+          if [ -z "${GH_CLIENT_ID}" ] || [ -z "${GH_CLIENT_SECRET}" ]; then
+            echo "::warning::GitHub OAuth secrets (GH_CLIENT_ID, GH_CLIENT_SECRET) are not set. Building with empty OAuth credentials; token login will still work, or add these secrets for OAuth login."
+          fi
+
+          KEYSTORE_PATH="${GITHUB_WORKSPACE}/release.keystore"
+          if [ -n "${KEYSTORE_BASE64}" ] && [ -n "${KEYSTORE_PASSWORD}" ] && [ -n "${KEY_ALIAS}" ] && [ -n "${KEY_PASSWORD}" ]; then
+            echo "${KEYSTORE_BASE64}" | base64 --decode > "${KEYSTORE_PATH}"
+            {
+              echo "SIGNING_STORE_FILE=${KEYSTORE_PATH}"
+              echo "SIGNING_STORE_PASSWORD=${KEYSTORE_PASSWORD}"
+              echo "SIGNING_KEY_ALIAS=${KEY_ALIAS}"
+              echo "SIGNING_KEY_PASSWORD=${KEY_PASSWORD}"
+            } >> "${GITHUB_ENV}"
+            echo "Using signing keystore from GitHub Secrets."
+          else
+            echo "::warning::Signing secrets (KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS, KEY_PASSWORD) are not all set. Generating an ephemeral keystore for this build; future APKs will not be upgrade-compatible until persistent signing secrets are configured."
+            EPHEMERAL_PASS="$(openssl rand -hex 24)"
+            keytool -genkeypair -v \
+              -keystore "${KEYSTORE_PATH}" \
+              -storetype PKCS12 \
+              -alias octodroid \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -storepass "${EPHEMERAL_PASS}" \
+              -keypass "${EPHEMERAL_PASS}" \
+              -dname "CN=OctoDroid, OU=CI, O=OctoDroid, L=Unknown, S=Unknown, C=US"
+            {
+              echo "SIGNING_STORE_FILE=${KEYSTORE_PATH}"
+              echo "SIGNING_STORE_PASSWORD=${EPHEMERAL_PASS}"
+              echo "SIGNING_KEY_ALIAS=octodroid"
+              echo "SIGNING_KEY_PASSWORD=${EPHEMERAL_PASS}"
+            } >> "${GITHUB_ENV}"
+          fi
+
+      - name: Run unit tests and build release APK
+        env:
+          GH_CLIENT_ID: ${{ secrets.GH_CLIENT_ID }}
+          GH_CLIENT_SECRET: ${{ secrets.GH_CLIENT_SECRET }}
+        run: |
+          chmod +x gradlew
+          ./gradlew testDebugUnitTest assembleRelease --no-daemon
+
+      - name: Resolve release tag and prepare APK
+        id: meta
+        env:
+          INPUT_TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          if [ "${GITHUB_REF_TYPE}" = "tag" ]; then
+            TAG="${GITHUB_REF_NAME}"
+          elif [ -n "${INPUT_TAG}" ]; then
+            TAG="${INPUT_TAG}"
+          else
+            VERSION_NAME="$(sed -nE 's/^[[:space:]]*versionName[[:space:]]+"([^"]+)".*/\1/p' app/build.gradle | head -n1)"
+            TAG="v${VERSION_NAME}"
+          fi
+          APK_SRC="app/build/outputs/apk/release/app-release.apk"
+          if [ ! -f "${APK_SRC}" ]; then
+            echo "::error::Expected signed release APK not found at ${APK_SRC}"
+            exit 1
+          fi
+          APK_NAME="OctoDroid-${TAG}.apk"
+          cp "${APK_SRC}" "${APK_NAME}"
+          echo "tag=${TAG}" >> "${GITHUB_OUTPUT}"
+          echo "apk_name=${APK_NAME}" >> "${GITHUB_OUTPUT}"
+
+      - name: Publish APK to GitHub Releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.meta.outputs.tag }}
+          APK_NAME: ${{ steps.meta.outputs.apk_name }}
+        run: |
+          set -euo pipefail
+          if gh release view "${TAG}" >/dev/null 2>&1; then
+            gh release upload "${TAG}" "${APK_NAME}" --clobber
+          else
+            gh release create "${TAG}" "${APK_NAME}" \
+              --title "OctoDroid ${TAG}" \
+              --generate-notes
+          fi
+
+      - name: Clean up temporary credentials
+        if: always()
+        run: |
+          rm -f "${GITHUB_WORKSPACE}/release.keystore" client.properties signing.properties

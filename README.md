@@ -4,6 +4,14 @@ OctoDroid
 =========
 This application provides access to [GitHub](https://github.com/) and lets you stay connected with your network
 
+About this Fork
+---------------
+This fork of OctoDroid changes nothing else and only adds:
+1. A **Use system font** toggle in Settings (replaces custom condensed fonts and WebView Roboto override with the device default font)
+2. **Color scheme** customizations in Settings (Default Green, Blue, Indigo, Teal, Purple, Red, Orange, Pink, Monochrome)
+
+All other existing OctoDroid functionality is kept intact.
+
 Download
 --------
 [<img src="https://f-droid.org/badge/get-it-on.png" alt="Get it on F-Droid" height="80px">](https://f-droid.org/packages/com.gh4a/)
@@ -80,6 +88,39 @@ ClientSecret="<CLIENT SECRET DISPLAYED IN APPLICATION SETTINGS>"
 ```bash
 ./gradlew tasks
 ```
+
+GitHub Actions & Release Secrets
+--------------------------------
+The workflow in `.github/workflows/release.yml` runs unit tests, builds the signed release APK, and uploads it to GitHub Releases. It triggers on pushing a `v*` tag or manually via **Actions -> Build and Release APK -> Run workflow** (`workflow_dispatch`, with an optional `tag` input defaulting to `v<versionName>` from `app/build.gradle`).
+
+Configure the following repository secrets under **Settings -> Secrets and variables -> Actions**:
+
+| Secret | Description |
+| --- | --- |
+| `GH_CLIENT_ID` | GitHub OAuth App client ID (callback URL: `gh4a://oauth`) |
+| `GH_CLIENT_SECRET` | GitHub OAuth App client secret |
+| `KEYSTORE_BASE64` | Base64-encoded release signing keystore (`.jks` or `.keystore`) |
+| `KEYSTORE_PASSWORD` | Password for the release keystore |
+| `KEY_ALIAS` | Key alias inside the release keystore |
+| `KEY_PASSWORD` | Password for the signing key |
+
+To generate a release keystore and encode it for `KEYSTORE_BASE64`:
+
+```bash
+keytool -genkeypair -v \
+  -keystore release.keystore \
+  -storetype PKCS12 \
+  -alias octodroid \
+  -keyalg RSA \
+  -keysize 2048 \
+  -validity 10000
+
+base64 -w 0 release.keystore
+```
+
+**Fallback behavior when secrets are missing:**
+- If `GH_CLIENT_ID` / `GH_CLIENT_SECRET` are not set, the build still succeeds with empty OAuth credentials (and logs a warning). Personal access token login continues to work.
+- If any of the four signing secrets are missing, the workflow generates an ephemeral keystore so the build still produces a signed installable `.apk` (and logs a warning). APKs signed with different ephemeral keys cannot be installed as upgrades over each other.
 
 Open Source Libraries
 ---------------------

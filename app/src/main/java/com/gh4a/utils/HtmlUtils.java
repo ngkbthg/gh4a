@@ -82,6 +82,10 @@ public class HtmlUtils {
         builder.append("-");
         builder.append(cssTheme);
         builder.append(".css' rel='stylesheet' type='text/css'/>");
+        if (("markdown".equals(cssType) || "diff".equals(cssType))
+                && ThemeUtils.useSystemFont(com.gh4a.Gh4Application.get())) {
+            builder.append("<style>body { font-family: sans-serif; }</style>");
+        }
     }
 
     private static class ReplySpan implements LeadingMarginSpan {

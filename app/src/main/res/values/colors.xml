@@ -52,4 +52,61 @@
     <color name="octodroid">#97C03E</color>
     <!-- Equal to primary, but not overridden in night mode -->
     <color name="launcher_bg">#65b345</color>
+
+    <!-- Additional color schemes (Light) -->
+    <color name="scheme_blue_primary">#1E88E5</color>
+    <color name="scheme_blue_primary_dark">#1565C0</color>
+    <color name="scheme_blue_accent">#1E88E5</color>
+    <color name="scheme_blue_link_text">#1565C0</color>
+    <color name="scheme_blue_fab">#42A5F5</color>
+    <color name="scheme_blue_breadcrumb_background">#64B5F6</color>
+
+    <color name="scheme_indigo_primary">#3F51B5</color>
+    <color name="scheme_indigo_primary_dark">#303F9F</color>
+    <color name="scheme_indigo_accent">#3F51B5</color>
+    <color name="scheme_indigo_link_text">#303F9F</color>
+    <color name="scheme_indigo_fab">#5C6BC0</color>
+    <color name="scheme_indigo_breadcrumb_background">#7986CB</color>
+
+    <color name="scheme_teal_primary">#009688</color>
+    <color name="scheme_teal_primary_dark">#00796B</color>
+    <color name="scheme_teal_accent">#009688</color>
+    <color name="scheme_teal_link_text">#00796B</color>
+    <color name="scheme_teal_fab">#26A69A</color>
+    <color name="scheme_teal_breadcrumb_background">#4DB6AC</color>
+
+    <color name="scheme_purple_primary">#7B1FA2</color>
+    <color name="scheme_purple_primary_dark">#6A1B9A</color>
+    <color name="scheme_purple_accent">#8E24AA</color>
+    <color name="scheme_purple_link_text">#6A1B9A</color>
+    <color name="scheme_purple_fab">#AB47BC</color>
+    <color name="scheme_purple_breadcrumb_background">#BA68C8</color>
+
+    <color name="scheme_red_primary">#D32F2F</color>
+    <color name="scheme_red_primary_dark">#C62828</color>
+    <color name="scheme_red_accent">#E53935</color>
+    <color name="scheme_red_link_text">#C62828</color>
+    <color name="scheme_red_fab">#EF5350</color>
+    <color name="scheme_red_breadcrumb_background">#E57373</color>
+
+    <color name="scheme_orange_primary">#EF6C00</color>
+    <color name="scheme_orange_primary_dark">#E65100</color>
+    <color name="scheme_orange_accent">#FB8C00</color>
+    <color name="scheme_orange_link_text">#E65100</color>
+    <color name="scheme_orange_fab">#FFA726</color>
+    <color name="scheme_orange_breadcrumb_background">#FFB74D</color>
+
+    <color name="scheme_pink_primary">#D81B60</color>
+    <color name="scheme_pink_primary_dark">#C2185B</color>
+    <color name="scheme_pink_accent">#E91E63</color>
+    <color name="scheme_pink_link_text">#C2185B</color>
+    <color name="scheme_pink_fab">#EC407A</color>
+    <color name="scheme_pink_breadcrumb_background">#F06292</color>
+
+    <color name="scheme_monochrome_primary">#455A64</color>
+    <color name="scheme_monochrome_primary_dark">#37474F</color>
+    <color name="scheme_monochrome_accent">#546E7A</color>
+    <color name="scheme_monochrome_link_text">#37474F</color>
+    <color name="scheme_monochrome_fab">#607D8B</color>
+    <color name="scheme_monochrome_breadcrumb_background">#78909C</color>
 </resources>

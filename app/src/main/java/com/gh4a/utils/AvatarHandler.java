@@ -350,7 +350,10 @@ public class AvatarHandler {
             mState = new UserNameState(userName, identifier);
 
             mPaint = new Paint();
-            mPaint.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
+            Typeface typeface = ThemeUtils.useSystemFont(com.gh4a.Gh4Application.get())
+                    ? Typeface.DEFAULT
+                    : Typeface.create("sans-serif-medium", Typeface.NORMAL);
+            mPaint.setTypeface(typeface);
             mPaint.setTextAlign(Paint.Align.CENTER);
             mPaint.setAntiAlias(true);
 

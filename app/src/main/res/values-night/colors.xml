@@ -38,4 +38,61 @@
     <color name="list_background">@android:color/transparent</color>
     <color name="icon_foreground">#ccffffff</color>
     <color name="breadcrumb_background">#587849</color>
+
+    <!-- Additional color schemes (Night) -->
+    <color name="scheme_blue_primary">#1565C0</color>
+    <color name="scheme_blue_primary_dark">#0D47A1</color>
+    <color name="scheme_blue_accent">#42A5F5</color>
+    <color name="scheme_blue_link_text">#64B5F6</color>
+    <color name="scheme_blue_fab">#1E88E5</color>
+    <color name="scheme_blue_breadcrumb_background">#1E4E79</color>
+
+    <color name="scheme_indigo_primary">#283593</color>
+    <color name="scheme_indigo_primary_dark">#1A237E</color>
+    <color name="scheme_indigo_accent">#7986CB</color>
+    <color name="scheme_indigo_link_text">#7986CB</color>
+    <color name="scheme_indigo_fab">#3949AB</color>
+    <color name="scheme_indigo_breadcrumb_background">#303B70</color>
+
+    <color name="scheme_teal_primary">#00695C</color>
+    <color name="scheme_teal_primary_dark">#004D40</color>
+    <color name="scheme_teal_accent">#26A69A</color>
+    <color name="scheme_teal_link_text">#4DB6AC</color>
+    <color name="scheme_teal_fab">#00897B</color>
+    <color name="scheme_teal_breadcrumb_background">#1B5E57</color>
+
+    <color name="scheme_purple_primary">#4A148C</color>
+    <color name="scheme_purple_primary_dark">#38006B</color>
+    <color name="scheme_purple_accent">#BA68C8</color>
+    <color name="scheme_purple_link_text">#CE93D8</color>
+    <color name="scheme_purple_fab">#7B1FA2</color>
+    <color name="scheme_purple_breadcrumb_background">#512D6D</color>
+
+    <color name="scheme_red_primary">#8E1B1B</color>
+    <color name="scheme_red_primary_dark">#6D1212</color>
+    <color name="scheme_red_accent">#EF5350</color>
+    <color name="scheme_red_link_text">#EF5350</color>
+    <color name="scheme_red_fab">#C62828</color>
+    <color name="scheme_red_breadcrumb_background">#6E2C2C</color>
+
+    <color name="scheme_orange_primary">#BF360C</color>
+    <color name="scheme_orange_primary_dark">#870000</color>
+    <color name="scheme_orange_accent">#FFA726</color>
+    <color name="scheme_orange_link_text">#FFB74D</color>
+    <color name="scheme_orange_fab">#EF6C00</color>
+    <color name="scheme_orange_breadcrumb_background">#7A4624</color>
+
+    <color name="scheme_pink_primary">#880E4F</color>
+    <color name="scheme_pink_primary_dark">#560027</color>
+    <color name="scheme_pink_accent">#F06292</color>
+    <color name="scheme_pink_link_text">#F48FB1</color>
+    <color name="scheme_pink_fab">#C2185B</color>
+    <color name="scheme_pink_breadcrumb_background">#6E2549</color>
+
+    <color name="scheme_monochrome_primary">#263238</color>
+    <color name="scheme_monochrome_primary_dark">#1C252A</color>
+    <color name="scheme_monochrome_accent">#90A4AE</color>
+    <color name="scheme_monochrome_link_text">#B0BEC5</color>
+    <color name="scheme_monochrome_fab">#546E7A</color>
+    <color name="scheme_monochrome_breadcrumb_background">#37474F</color>
 </resources>

@@ -11,15 +11,15 @@
 
     <style name="TextAppearance.ItemTitle" parent="TextAppearance.AppCompat.Medium">
         <item name="android:textColor">?android:attr/textColorPrimary</item>
-        <item name="android:fontFamily">sans-serif-condensed</item>
+        <item name="android:fontFamily">?attr/condensedFontFamily</item>
     </style>
 
     <style name="TextAppearance.HeaderTitle" parent="TextAppearance.AppCompat.Large">
-        <item name="android:fontFamily">sans-serif-condensed</item>
+        <item name="android:fontFamily">?attr/condensedFontFamily</item>
     </style>
 
     <style name="TextAppearance.CountHeaderItem" parent="TextAppearance.AppCompat.Large">
-        <item name="android:fontFamily">sans-serif-condensed</item>
+        <item name="android:fontFamily">?attr/condensedFontFamily</item>
     </style>
 
     <style name="TextAppearance.Header" parent="TextAppearance.AppCompat.Body1">
@@ -73,7 +73,7 @@
         <item name="android:paddingRight">@dimen/content_padding</item>
         <item name="android:minHeight">48dp</item>
         <item name="android:gravity">center_vertical</item>
-        <item name="android:fontFamily">sans-serif-condensed</item>
+        <item name="android:fontFamily">?attr/condensedFontFamily</item>
         <item name="android:textStyle">bold</item>
         <item name="android:textAllCaps">true</item>
     </style>

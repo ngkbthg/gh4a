@@ -55,6 +55,7 @@ public class CreateReviewActivity extends AppCompatActivity implements
     @Override
     public void onCreate(Bundle savedInstanceState) {
         setTheme(R.style.BottomSheetTheme);
+        com.gh4a.utils.ThemeUtils.applyThemeOverlays(this);
         super.onCreate(savedInstanceState);
 
         setContentView(R.layout.comment_editor);
